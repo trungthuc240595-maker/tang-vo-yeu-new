@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Chúc Mừng Sinh Nhật Vợ Yêu</title>
+    <style>
+        body { margin: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #ffe4e1; overflow: hidden; }
+        .slide-container { width: 100vw; height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; color: #d02090; }
+        .slide { display: none; padding: 20px; animation: fadeIn 2s; }
+        .active { display: block; }
+        h1 { font-size: 3rem; margin-bottom: 10px; }
+        p { font-size: 1.5rem; font-style: italic; }
+        .heart { color: #ff69b4; font-size: 50px; animation: pulse 1s infinite; }
+        
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.2); } 100% { transform: scale(1); } }
+        
+        button { background: #ff69b4; border: none; padding: 10px 20px; color: white; border-radius: 20px; cursor: pointer; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container">
+        <div class="slide active">
+            <div class="heart">❤</div>
+            <h1>Chào công chúa của 3 bố con!</h1>
+            <a href="https://anhsieuviet.com/image/agwX8W"><img src="https://sv2.anhsieuviet.com/2026/01/12/image5321b15b29de0000.th.png" alt="image5321b15b29de0000.png" border="2" /></a>
+            <p>Hôm nay là một ngày đặc biệt nhất trong năm...</p>
+            <button onclick="nextSlide(1)">Bấm vào đây đi Vợ Yêu</button>
+        </div>
+
+        <div class="slide">
+            <h1>12 / 01 / 1999</h1>
+            <h1>Ngày mà thiên thần xinh đẹp nhất thế gian này ra đời.</h1>
+            <a href="https://anhsieuviet.com/image/agwC03"><img src="https://sv2.anhsieuviet.com/2026/01/12/imagee7c202e96e5d327f.th.png" alt="imagee7c202e96e5d327f.png" border="2" /></a>
+            <h1><button onclick="nextSlide(2)">Tiếp tục nào mẹ Kem, Sóc...</button></h1>
+        </div>
+
+        <div class="slide">
+            <h1>Chúc mừng sinh nhật Vợ yêu!</h1>
+            <h1>Chúc mừng sinh nhật mẹ Kem-Sóc!</h1>
+            <p>Cảm ơn em đã xuất hiện và làm thế giới của anh và 2 con rực rỡ hơn.</p>
+            <a href="https://anhsieuviet.com/image/agwsl4"><img src="https://sv2.anhsieuviet.com/2026/01/12/image77887ce6b15f7ab4.th.png" alt="image77887ce6b15f7ab4.png" border="0" /></a>
+            <p>Tuổi mới thật hạnh phúc và mãi xinh đẹp nhé Vợ của Anh!</p>
+            <div class="heart">❤❤❤</div>
+        </div>
+    </div>
+
+    <script>
+        function nextSlide(n) {
+            const slides = document.querySelectorAll('.slide');
+            slides[n-1].classList.remove('active');
+            slides[n].classList.add('active');
+        }
+    </script>
+</body>
+</html>
